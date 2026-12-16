@@ -1,0 +1,8 @@
+# ML Lab Examination - Questions 1, 2 and 3
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+statsmodels
